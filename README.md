@@ -1,41 +1,20 @@
-#Python Seminar Projects
+# Python Seminar Projects
 
-This repository holds the Python projects I built during a 10 day hands on seminar in my college. The program focused on re engineering practices and helped me move from basic concepts to practical problem solving.
+A collection of Python programs built during a **10-day hands-on college seminar** focused on re-engineering practices, logic building, and practical problem-solving.
 
-#What this repo includes
+## Projects Included
+- `NewSnake.py` — Classic Snake game in Python
+- `TicTacToe.py` — Interactive Tic-Tac-Toe game
 
-Small practice scripts
+## Skills Covered
+- Variables, data types, conditions, and loops
+- Functions and modular code
+- File handling and basic data structures
+- Debugging and clean coding habits
 
-Mini projects from daily sessions
-
-Exercises that cover logic building
-
-Assignments that apply core Python skills
-
-#Skills covered
-
-Variables and data types
-
-Conditions and loops
-
-Functions
-
-File handling
-
-Basic data structures
-
-Simple algorithms
-
-Debugging and clean code habits
-
-#Purpose
-
-This repo is a record of my learning journey. I will keep adding new files as I improve and try new ideas.
-
-#How to use
-
-Clone the repo
-
-Open any project folder
-
-Run the Python file with your preferred environment
+## How to Run
+```bash
+git clone https://github.com/aryan12985-77/Python_projects.git
+cd Python_projects
+python TicTacToe.py
+```
